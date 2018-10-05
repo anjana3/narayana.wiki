@@ -2,6 +2,6 @@
 
 https://scholar.google.co.in/
 
-(the best to** search for data sets** in **google*******)
+(the best to **search for data sets** in **google*******)
 
 https://toolbox.google.com/datasetsearch
