@@ -9,3 +9,5 @@
 **Visualizing Machine Learning with Plotly and Domino**
 
 > https://blog.dominodatalab.com/visualizing-data-with-plotly-and-domino/
+
+> https://blog.dominodatalab.com/video-exploring-limits-parallelized-machine-learning/
