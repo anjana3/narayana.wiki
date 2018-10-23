@@ -1,7 +1,7 @@
 **…or create a new repository on the command line**
 echo "# Demo_git" >> README.md
 
-git init
+`git init`
 
 git add README.md
 
