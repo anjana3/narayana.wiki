@@ -7,3 +7,7 @@
 **(best visualization for machine learning)**
 
 > http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
+
+**(best to integrate the animation with r-programming**** and css)**
+
+> http://vallandingham.me/
