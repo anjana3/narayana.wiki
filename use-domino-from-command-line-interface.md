@@ -1,17 +1,28 @@
 Steps to follow for domino from CLI:
 1.go to the directory where domino has
 
-cd Downloads
+`cd domino file path`
 
-domino help
+`domino help`
 
-domino login
+`domino login`
 
 enter :
 
-https://trail.dominodatalab.com
+`https://trail.dominodatalab.com`
 
-domino upload -m "add files"
+`enter username`
+`password`
+
+### get the project folder into your local machine
+
+`domino get Tensorflow`
+
+###go to folder root of tensorflow in command line
+
+add any datasets to that edit files and enter
+
+`domino upload -m "add files"`
 
 
 
