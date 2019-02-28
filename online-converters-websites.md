@@ -2,6 +2,3 @@
 
 > https://ezgif.com/video-to-gif
 
-**(Best Language converter from any language to any language)**
-
-> https://www.bing.com/translator
