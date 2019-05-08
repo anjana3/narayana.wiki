@@ -6,6 +6,10 @@
 
 > https://anjananarayana.shinyapps.io/sentiment/
 
-**(aml application)**
+**(aml application tensorflow)**
 
 > https://anjananarayana.shinyapps.io/AMLapplication/
+
+**( shiny app for fission ) **
+
+> https://anjananarayana.shinyapps.io/fission/
